@@ -13,7 +13,7 @@ const assignments = [
 export default function Home() {
   return (
     <View style={styles.container}>
-      <Text style={styles.heading}>React Native Assignments</Text>
+      <Text style={styles.heading}>Mobile Dev Assignments</Text>
       <Text style={styles.subtitle}>
         Select an assignment to explore.
       </Text>
